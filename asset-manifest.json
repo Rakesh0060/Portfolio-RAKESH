@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Portfolio-RAKESH/static/css/main.fa232c1c.css",
+    "main.js": "/Portfolio-RAKESH/static/js/main.d0ecc092.js",
+    "static/js/453.0fd0473f.chunk.js": "/Portfolio-RAKESH/static/js/453.0fd0473f.chunk.js",
+    "static/media/profilephoto.jpg": "/Portfolio-RAKESH/static/media/profilephoto.401ba3cdb6372c08c8bc.jpg",
+    "index.html": "/Portfolio-RAKESH/index.html",
+    "main.fa232c1c.css.map": "/Portfolio-RAKESH/static/css/main.fa232c1c.css.map",
+    "main.d0ecc092.js.map": "/Portfolio-RAKESH/static/js/main.d0ecc092.js.map",
+    "453.0fd0473f.chunk.js.map": "/Portfolio-RAKESH/static/js/453.0fd0473f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fa232c1c.css",
+    "static/js/main.d0ecc092.js"
+  ]
+}
