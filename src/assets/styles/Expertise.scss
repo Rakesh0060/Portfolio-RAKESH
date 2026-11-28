@@ -1,0 +1,6 @@
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.col p { margin: 8px 0 16px; color: var(--text-2); }
+
+@media (max-width: 960px) {
+  .cols { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}

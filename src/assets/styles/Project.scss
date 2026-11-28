@@ -1,0 +1,23 @@
+.projects { margin: 0; padding: 0; list-style: none; }
+.project {
+  border-top: 1px solid var(--line);
+  &:first-child { border-top: 0; }
+  a {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px;
+    padding: 24px 12px; margin: 0 -12px; border-radius: 12px;
+    transition: background-color 150ms var(--ease);
+    &:hover { background: var(--surface); }
+    &:hover .project-title .icon { color: var(--accent-ink); }
+  }
+  p { margin: 0 0 8px; color: var(--text-2); }
+  .mono { overflow-wrap: anywhere; }
+}
+.project-title {
+  display: flex; align-items: flex-start; gap: 8px;
+  .icon { margin-top: 4px; color: var(--text-3); transition: color 150ms var(--ease); }
+}
+.project .project-sub { color: var(--text); margin-bottom: 4px; }
+
+@media (max-width: 960px) {
+  .project a { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+}
